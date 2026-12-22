@@ -1,0 +1,57 @@
+:root{--bg:#f7faf9;--card:#fff;--ink:#12302b;--muted:#4b635f;--brand:#0f766e;--brand-d:#0b5a54;--line:#d8e5e2;--soft:#e7f4f1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px}
+a{color:var(--brand-d)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;padding:10px 16px}
+.logo{font-weight:800;font-size:20px;color:var(--brand);text-decoration:none;letter-spacing:.3px}
+.logo span{color:var(--ink)}
+.menu{border-top:1px solid var(--line);background:var(--card)}
+.menu .wrap{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:8px 16px;-webkit-overflow-scrolling:touch}
+.menu a{text-decoration:none;color:var(--muted);font-size:15px;padding:4px 12px;border-radius:999px;border:1px solid transparent}
+.menu a.on{background:var(--soft);color:var(--brand-d);border-color:var(--line);font-weight:700}
+.hero{background:linear-gradient(135deg,#0f766e,#115e59);color:#fff;padding:36px 0 40px}
+.hero.small{padding:26px 0 28px}
+.hero h1{margin:0 0 10px;font-size:28px;line-height:1.5}
+.hero p{margin:0 0 18px;color:#d8f3ee}
+.hero.small p{margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;background:#fff;color:var(--brand-d);font-weight:700;padding:12px 22px;border-radius:10px;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #9fded5}
+.btn.primary{background:var(--brand);color:#fff;width:100%;padding:14px}
+.btn.primary.inline{width:auto;display:inline-block}
+.btn.primary:hover{background:var(--brand-d)}
+section{padding:26px 0}
+h2{font-size:23px;margin:0 0 12px}
+h3{margin:0 0 6px;font-size:18px;color:var(--brand-d)}
+ul{padding-inline-start:22px;margin:6px 0}
+li{margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card p{margin:0 0 4px;color:var(--muted);font-size:16px}
+ol.steps{padding-inline-start:22px}
+ol.steps li{margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:15px;text-decoration:none;color:var(--ink)}
+a.chip:hover{background:#d4ece7}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:16px}
+label.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:14px 0}
+label.chk input{width:auto;margin-top:6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #b9cdc9;border-radius:9px;font:inherit;background:#fff;color:var(--ink);margin-top:4px}
+textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;opacity:0;height:1px;width:1px;overflow:hidden;clip:rect(0 0 0 0);pointer-events:none}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.status{margin-top:12px;font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted)}
+.disclaimer{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15px}
+.en{direction:ltr;text-align:left}
+footer{border-top:1px solid var(--line);background:var(--card);padding:22px 0 90px;margin-top:20px;font-size:14px;color:var(--muted)}
+.flinks a{margin-inline-end:12px;color:var(--muted)}
+.wa{position:fixed;inset-inline-end:16px;bottom:16px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:50}
+@media(min-width:700px){.hero h1{font-size:34px}}
