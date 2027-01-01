@@ -71,4 +71,7 @@ footer{background:#0b3f3a;color:#bfe3dd;padding:22px 0 90px;margin-top:20px;font
 footer .disclaimer{background:#0f544d;border-color:#1a6d64;color:#e0f7f3}
 .flinks a{margin-inline-end:12px;color:#ffd58a}
 .wa{position:fixed;inset-inline-end:16px;bottom:16px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:50}
+figure.media{margin:14px 0 0}
+.media img,.media video{width:100%;height:auto;max-height:520px;object-fit:cover;border-radius:12px;display:block;background:#000}
+.media figcaption{font-size:14px;color:var(--muted);margin-top:6px}
 @media(min-width:700px){.hero h1{font-size:34px}}
